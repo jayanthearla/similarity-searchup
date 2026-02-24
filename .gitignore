@@ -1,0 +1,40 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Virtual Environment
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ML / Torch / Models
+*.h5
+*.p
+*.pkl
+*.pt
+*.pth
+*.dll
+
+# ML Models
+*.h5
+*.p
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large data
+*.csv
+*.zip
+*.mp4
