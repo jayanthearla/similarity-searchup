@@ -1,5 +1,7 @@
 # Image Retrieval System
 
+venv\Scripts\activate
+
 A full-stack Flask web application for image similarity search using Vision Transformer (ViT-B/16) features and FAISS IVF indexing.
 
 ## Features

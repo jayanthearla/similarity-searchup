@@ -1,0 +1,14 @@
+Comparison Results
+==================
+
+Model 1 (CLS Token, 768D):
+  Mean Similarity: 0.7739
+  Std Similarity: 0.0677
+
+Model 2 (CLS + Patch Mean, 1536D):
+  Mean Similarity: 0.7975
+  Std Similarity: 0.0611
+
+Difference:
+  Mean: 0.0236
+  Std: -0.0065

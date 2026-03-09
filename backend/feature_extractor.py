@@ -148,3 +148,9 @@ class FeatureExtractor:
         logger.info(f"Successfully extracted features from {len(valid_image_paths)} images")
         
         return features_array, valid_image_paths, metadata
+
+
+
+
+
+

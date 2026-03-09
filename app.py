@@ -8,7 +8,7 @@ import os
 import json
 import urllib.parse
 from werkzeug.utils import secure_filename
-from backend.feature_extractor import FeatureExtractor
+from backend.feature_extractor_m3cosine import FeatureExtractor
 from backend.index_builder import IndexBuilder
 from backend.search_engine import SearchEngine
 import threading

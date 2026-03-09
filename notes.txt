@@ -1,0 +1,51 @@
+Model 1vs Model2 
+
+CLS stands for “Classification Token.” It is a special learnable token used in Transformer models like Vision Transformers (ViT)
+
+Vision Transformers process images as patch tokens.
+Original code ignored most of them.
+Modified code includes:
+CLS → global semantics
+Patch mean → spatial context
+This improves:
+image retrieval
+similarity search
+clustering
+indexing
+
+| Property            | Before | After  |
+| ------------------- | ------ | ------ |
+| Feature size        | 768    | 1536   |
+| Uses CLS token      | ✅      | ✅      |
+| Uses patch tokens   | ❌      | ✅      |
+| Spatial information | Low    | Higher |
+| Retrieval accuracy  | Medium | Better |
+
+Before
+
+Uses only 1 token
+
+CLS
+
+Transformer output structure:
+
+[CLS] [P1] [P2] [P3] ... [P196]
+
+But original code keeps only:
+
+[CLS]
+
+After
+
+Uses both
+
+[CLS] + mean(P1..P196)
+
+This uses information from all patches.
+
+|                   | Before   | After            |
+| ----------------- | -------- | ---------------- |
+| Feature dim       | 768      | 1536             |
+| Tokens used       | CLS only | CLS + patches    |
+| Information       | Global   | Global + spatial |
+| Retrieval quality | Good     | Better           |
